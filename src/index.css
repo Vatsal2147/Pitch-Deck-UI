@@ -1,0 +1,8 @@
+@import "tailwindcss";   
+
+button:hover{
+    background-color: rgb(25, 25, 120);
+    transition: ease-in-out;
+    transition-duration: 0.3s;
+
+}
